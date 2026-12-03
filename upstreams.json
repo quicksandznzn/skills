@@ -19,9 +19,9 @@
     "destination": "skills/code-review",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "a496f5513d4a4cf889bc48e189e579f4b0bdf6aa",
+    "commit": "58af1d77d729302e277e034758973e42561a63f8",
     "purpose": "Review code changes against repository standards and the originating specification.",
-    "updated_at": "2026-10-29"
+    "updated_at": "2026-12-03"
   },
   {
     "name": "codebase-design",
@@ -199,8 +199,8 @@
     "destination": "skills/ui-ux-pro-max",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "5b829a25718a9156c809403bc09d259ca87e89b7",
+    "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
     "purpose": "Provide searchable UI/UX design guidance, design systems, and stack-specific implementation recommendations.",
-    "updated_at": "2026-12-02"
+    "updated_at": "2026-12-03"
   }
 ]
