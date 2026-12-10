@@ -67,9 +67,9 @@
     "destination": "skills/grilling",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+    "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
     "purpose": "Stress-test a plan or decision through a structured, relentless interview.",
-    "updated_at": "2026-12-05"
+    "updated_at": "2026-12-10"
   },
   {
     "name": "grill-me",
@@ -199,8 +199,8 @@
     "destination": "skills/ui-ux-pro-max",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "9ea32acb021f2a8cc1389cc941f9219c75d16e8e",
+    "commit": "95b29e8302d486bb41278b3e0d3602637d7e059a",
     "purpose": "Provide searchable UI/UX design guidance, design systems, and stack-specific implementation recommendations.",
-    "updated_at": "2026-12-09"
+    "updated_at": "2026-12-10"
   }
 ]
