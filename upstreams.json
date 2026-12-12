@@ -55,9 +55,9 @@
     "destination": "skills/tdd",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "b0618bc436ad893b3c5e84e55fba86586d34a404",
+    "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
     "purpose": "Build features and fix bugs with a red-green-refactor test cycle.",
-    "updated_at": "2026-10-08"
+    "updated_at": "2026-12-12"
   },
   {
     "name": "grilling",
@@ -151,9 +151,9 @@
     "destination": "skills/ponytail-review",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "9cc65d03aa2da1db7121b912d03596409ee340b8",
+    "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356",
     "purpose": "Review a code diff only for unnecessary complexity and removable code.",
-    "updated_at": "2026-10-08"
+    "updated_at": "2026-12-12"
   },
   {
     "name": "simplify-code",
