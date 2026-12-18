@@ -7,9 +7,9 @@
     "destination": "skills/design-taste-frontend",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8",
+    "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
     "purpose": "Design and build polished frontend pages without generic template styling.",
-    "updated_at": "2026-11-07"
+    "updated_at": "2026-12-17"
   },
   {
     "name": "code-review",
@@ -199,7 +199,7 @@
     "destination": "skills/ui-ux-pro-max",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "a998fdd65285114bf17fd79e608201307db60550",
+    "commit": "b8120d26abb98dd435d8fdc47f780e44475b357b",
     "purpose": "Provide searchable UI/UX design guidance, design systems, and stack-specific implementation recommendations.",
     "updated_at": "2026-12-17"
   }
