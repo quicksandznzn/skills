@@ -199,8 +199,8 @@
     "destination": "skills/ui-ux-pro-max",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "b8120d26abb98dd435d8fdc47f780e44475b357b",
+    "commit": "08bf7cb659675b8a5a7957904bc36315f0f798fe",
     "purpose": "Provide searchable UI/UX design guidance, design systems, and stack-specific implementation recommendations.",
-    "updated_at": "2026-12-17"
+    "updated_at": "2026-12-22"
   }
 ]
