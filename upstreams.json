@@ -43,9 +43,9 @@
     "destination": "skills/implement",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+    "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
     "purpose": "Implement work from an agreed specification or ticket set.",
-    "updated_at": "2026-12-15"
+    "updated_at": "2026-12-27"
   },
   {
     "name": "tdd",
@@ -199,8 +199,8 @@
     "destination": "skills/ui-ux-pro-max",
     "license": "LICENSE",
     "license_name": "MIT",
-    "commit": "6ee57c6a2942d0ab868b022229f5a20c306e9f9a",
+    "commit": "336a501bafa5d34c3d91f39b45d35636d410252b",
     "purpose": "Provide searchable UI/UX design guidance, design systems, and stack-specific implementation recommendations.",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-27"
   }
 ]
